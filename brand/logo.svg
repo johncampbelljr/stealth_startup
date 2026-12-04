@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400"><defs><radialGradient id="bg" cx=".5" cy=".55" r=".7"><stop offset="0" stop-color="#16303d"/><stop offset="1" stop-color="#07080a"/></radialGradient></defs><rect width="400" height="400" fill="url(#bg)"/><defs><linearGradient id="d" x1="0" y1="100" x2="0" y2="280" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".5" stop-color="#fff" stop-opacity="0.95"/><stop offset="1" stop-color="#fff" stop-opacity="0.6"/></linearGradient>
+<mask id="m" maskUnits="userSpaceOnUse" x="0" y="100" width="320" height="190"><rect y="100" width="320" height="190" fill="url(#d)"/></mask>
+<filter id="b" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="1.45"/><feFuncG type="linear" slope="1.45"/><feFuncB type="linear" slope="1.45"/></feComponentTransfer></filter></defs>
+<g transform="translate(-17.600000000000023 -1.2800000000000011) scale(1.36)" stroke-width=".6" stroke-linejoin="round"><g mask="url(#m)"><g filter="url(#b)">          <path fill="#6fa3bd" stroke="#6fa3bd" d="M104 100 L82 128 L140 136 Z"/>
+          <path fill="#5b8fa9" stroke="#5b8fa9" d="M104 100 L140 136 L164 100 Z"/>
+          <path fill="#4d809a" stroke="#4d809a" d="M164 100 L140 136 L186 130 Z"/>
+          <path fill="#41718a" stroke="#41718a" d="M164 100 L186 130 L216 100 Z"/>
+          <path fill="#376379" stroke="#376379" d="M216 100 L232 122 L186 130 Z"/>
+          <path fill="#4f839d" stroke="#4f839d" d="M82 128 L74 162 L118 182 L140 136 Z"/>
+          <path fill="#3f7089" stroke="#3f7089" d="M140 136 L118 182 L166 196 Z"/>
+          <path fill="#356279" stroke="#356279" d="M140 136 L166 196 L186 130 Z"/>
+          <path fill="#2c5468" stroke="#2c5468" d="M186 130 L166 196 L212 172 Z"/>
+          <path fill="#294e61" stroke="#294e61" d="M186 130 L212 172 L246 158 L232 122 Z"/>
+          <path fill="#41728b" stroke="#41728b" d="M74 162 L96 204 L118 182 Z"/>
+          <path fill="#356178" stroke="#356178" d="M96 204 L128 242 L118 182 Z"/>
+          <path fill="#2e576c" stroke="#2e576c" d="M118 182 L128 242 L166 196 Z"/>
+          <path fill="#274c5f" stroke="#274c5f" d="M128 242 L160 278 L166 196 Z"/>
+          <path fill="#213f50" stroke="#213f50" d="M166 196 L160 278 L190 246 Z"/>
+          <path fill="#234557" stroke="#234557" d="M166 196 L190 246 L212 172 Z"/>
+          <path fill="#1d3a49" stroke="#1d3a49" d="M190 246 L226 206 L212 172 Z"/>
+          <path fill="#21414f" stroke="#21414f" d="M226 206 L246 158 L212 172 Z"/>
+        </g></g><g>          <path fill="#ffffff" stroke="#ffffff" d="M146 52 L164 18 L158 62 Z"/>
+          <path fill="#e9eef0" stroke="#e9eef0" d="M116 100 L130 66 L146 52 L158 62 L142 100 Z"/>
+          <path fill="#d6dfe3" stroke="#d6dfe3" d="M142 100 L158 62 L164 100 Z"/>
+          <path fill="#b9c8d0" stroke="#b9c8d0" d="M164 18 L180 44 L180 74 L158 62 Z"/>
+          <path fill="#8fa5b1" stroke="#8fa5b1" d="M180 44 L190 58 L208 100 L180 74 Z"/>
+          <path fill="#a5b8c2" stroke="#a5b8c2" d="M158 62 L180 74 L208 100 L164 100 Z"/>
+        </g></g><defs><radialGradient id="l" gradientUnits="userSpaceOnUse" cx="200" cy="134.72" r="190"><stop offset="0" stop-color="#d9ff3d"/><stop offset="1" stop-color="#d9ff3d" stop-opacity="0"/></radialGradient></defs><rect y="132.97" width="400" height="3.5" fill="url(#l)"/></svg>
